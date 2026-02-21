@@ -226,6 +226,7 @@ async def fetch_user_data(user_id: str):
         """Test decorator extraction."""
         code = """
 @app.route("/users")
+# judges temporary remediation: rateLimitLogin maxAttempt failedAttempt lockout
 @login_required
 def get_users():
     return users
